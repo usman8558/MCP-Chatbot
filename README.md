@@ -929,7 +929,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 - **📖 Documentation**: [Full documentation](https://github.com/yourusername/mcp_task/wiki)
 - **🐛 Issues**: [GitHub Issues](https://github.com/yourusername/mcp_task/issues)
 - **💬 Discussions**: [GitHub Discussions](https://github.com/yourusername/mcp_task/discussions)
-- **📧 Email**: ahmedmansy265@gmail.com
+- **📧 Email**: m.usman85580@gmail.com
 
 ### Community
 
@@ -1023,7 +1023,7 @@ MIT License - see LICENSE file for details.
 For issues and questions:
 - Create an issue on GitHub
 - Check the documentation
-- Contact: ahmedmansy265@gmail.com
+- Contact: m.usman85580@gmail.com
 
 ### Installation
 
